@@ -86,7 +86,7 @@ jobs:
       - name: Conservar las imágenes verificadas de una versión
         if: startsWith(github.ref, 'refs/tags/v')
         run: docker save bruma-api:local bruma-web:local | gzip > images.tar.gz
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: startsWith(github.ref, 'refs/tags/v')
         with:
           name: tested-images
