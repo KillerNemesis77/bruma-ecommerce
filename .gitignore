@@ -1,0 +1,14 @@
+.env.*
+!.env.example
+*.log
+target/
+dist/
+node_modules/
+coverage/
+.vscode/
+.idea/
+*.iml
+.DS_Store
+playwright-report/
+test-results/
+*.webm
